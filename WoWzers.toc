@@ -1,0 +1,8 @@
+## Interface: 20506
+## Title: WoWzers
+## Notes: Spellbook emote menu
+## Author: GaeFrogge
+## SavedVariables: WoWzersDB
+
+EmoteTable.lua
+WoWzers.lua
