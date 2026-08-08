@@ -40,9 +40,7 @@ end)
 
 -- Button data function
 local function PopulateButtons(button, emoteData)
-   local icon = button:CreateTexture(nil, "ARTWORK")
-   icon:SetAllPoints(button)
-   icon:SetTexture(emoteData.icon)
+   button.icon:SetTexture(emoteData.icon)
    button:SetScript("OnClick", function(self)
         DoEmote(emoteData.token)
    end)
@@ -294,6 +292,9 @@ end)
 for i = 1, 15 do
    local emoteButton = CreateFrame("Button", "EmoteButton" .. i, WoWzersFrame)
    emoteButton:SetSize(48, 48)
+   local icon = emoteButton:CreateTexture(nil, "ARTWORK")
+   icon:SetAllPoints(emoteButton)
+   emoteButton.icon = icon
    PopulateButtons(emoteButton, EmotesList[i])
    
    if i == 1 then
